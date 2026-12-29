@@ -2628,6 +2628,14 @@
     "origin": "wikimedia-commons"
   },
   {
+    "slug": "zipline",
+    "title": "Zipline",
+    "hex": "FF40CC",
+    "source": "https://zipline.fast/favicon.svg",
+    "sector": "tech",
+    "origin": "official-site"
+  },
+  {
     "slug": "zone",
     "title": "Zone",
     "hex": "753BBD",
